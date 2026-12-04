@@ -14,11 +14,11 @@
 
 | 平台 | 主通道 | 备用池 |
 |---|---|---|
-| QQ 音乐 | 星海 Web（~115ms） | vkeys / 星海后端 / lxmusic / mikus / haitangw / 317ak |
-| 网易云 | 星海 Web | GD / 星海后端 / lxmusic / mikus / haitangw / rxtool / ffapi |
-| 酷狗 | 星海 Web（需 hash） | 星海后端 / baka / 90svip / tom / haitangw |
+| QQ 音乐 | 星海（~115ms） | vkeys / 星海后端 / lxmusic / mikus / haitangw / 317ak |
+| 网易云 | 星海 | GD / 星海后端 / lxmusic / mikus / haitangw / rxtool / ffapi |
+| 酷狗 | 星海 （需 hash） | 星海后端 / baka / 90svip / tom / haitangw |
 | 酷我 | 酷我 mobi（~139ms） | 星海 Web / 星海后端 / haitangw / lxmusic / xcloudv / nxinxz |
-| 咪咕 | 星海 Web | 星海后端 / lxmusic / haitangw / mikus |
+| 咪咕 | 星海 | 星海后端 / lxmusic / haitangw / mikus |
 
 **特性**：6 小时 URL 缓存、星海令牌自动续期（4 分钟 TTL + 403 刷新）、三级域名容灾、音质自动降级。
 
